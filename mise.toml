@@ -1,5 +1,5 @@
 [tools]
-java = "temurin-8.0.482+8"
+java = "{% if os() == 'macos' %}zulu-8.92.0.21{% else %}temurin-8.0.482+8{% endif %}"
 python = "3.11"
 
 [env]
