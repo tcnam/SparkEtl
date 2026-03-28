@@ -1,0 +1,10 @@
+[tools]
+java = "temurin-8.0.482+8"
+python = "3.11"
+
+[env]
+_.python.venv = { path = ".venv" }
+
+[tasks.main]
+description = "Run main.py script"
+run = "uv run python main.py"
