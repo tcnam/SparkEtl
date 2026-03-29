@@ -3,7 +3,7 @@ import time
 
 # Replace with your actual Spark Connect Server IP or hostname
 # If running on the same machine as Docker, use 'localhost'
-remote_url = "sc://localhost:15002"
+remote_url = "sc://100.84.28.115:15002"
 
 print(f"--- Attempting to connect to {remote_url} ---")
 
